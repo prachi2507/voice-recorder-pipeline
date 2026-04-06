@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+local-bucket/
+apps/server/.env
+apps/web/.env.local
+.env
+*.env
+.turbo/
